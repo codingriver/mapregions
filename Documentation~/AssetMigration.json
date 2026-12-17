@@ -1,0 +1,355 @@
+{
+  "previousPackageId": "com.codingriver.map-regions",
+  "packageId": "com.codingriver.mapregions",
+  "guidGeneration": "UnityEditor.GUID.Generate",
+  "assetMappings": [
+    {
+      "oldGuid": "08b1a55e90970af4dbc10094492bdb0c",
+      "oldPath": "Packages/com.codingriver.map-regions/CHANGELOG.md",
+      "newPath": "Packages/com.codingriver.mapregions/CHANGELOG.md",
+      "newGuid": "ddcaa1f9f2112fc49967a969226eca2d"
+    },
+    {
+      "oldGuid": "fd7a2a53040b7314a8c1ba9557963469",
+      "oldPath": "Packages/com.codingriver.map-regions/package.json",
+      "newPath": "Packages/com.codingriver.mapregions/package.json",
+      "newGuid": "523dc763f5e737a49bbf9e8eb0db7cfb"
+    },
+    {
+      "oldGuid": "fe983e92f588e3b43b1244be7be0d8d0",
+      "oldPath": "Packages/com.codingriver.map-regions/README.md",
+      "newPath": "Packages/com.codingriver.mapregions/README.md",
+      "newGuid": "3c18a0c4803de074da256cd888b88bb1"
+    },
+    {
+      "oldGuid": "ec17cb521a6b1204ea3402065273f1c3",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime",
+      "newGuid": "e4aa54e533bf3324c9447dc5424b91aa"
+    },
+    {
+      "oldGuid": "6028c26ec48b8f54f86ce9247e768e1a",
+      "oldPath": "Packages/com.codingriver.map-regions/Tests",
+      "newPath": "Packages/com.codingriver.mapregions/Tests",
+      "newGuid": "af9f111c3e880bf478c4ec39c073c42e"
+    },
+    {
+      "oldGuid": "796e021c0d0117241899a17aadb60fe4",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/CodingRiver.MapRegions.asmdef",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/CodingRiver.MapRegions.asmdef",
+      "newGuid": "0f3840186be04754e9d1b8fd1871ef52"
+    },
+    {
+      "oldGuid": "75abd1948000af44eab18b21fa45f0a5",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Geometry",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Geometry",
+      "newGuid": "1828940cdde33fe40919fa733f3d6237"
+    },
+    {
+      "oldGuid": "5474cfa846c6b804cb5eb22e56260227",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Materials",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Materials",
+      "newGuid": "f25abd48e60b9d247a9d3d5729838eb0"
+    },
+    {
+      "oldGuid": "e1ec3eff11ec038448ac0a32050b445f",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Prefabs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Prefabs",
+      "newGuid": "70b090f4678cb504aa42cd1f82b18296"
+    },
+    {
+      "oldGuid": "1700ecc2fc0686449974f8c52e4b0bb2",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers",
+      "newGuid": "e6b3dd499805c204d93fbb8da63c8d08"
+    },
+    {
+      "oldGuid": "028031a6a8723de4f999d772b27e5d38",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Shaders",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Shaders",
+      "newGuid": "5565ecd2936b24f4bad465358bdf2657"
+    },
+    {
+      "oldGuid": "990a35ac0381bb2448aa5f97bd3fd4f9",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Sprites",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Sprites",
+      "newGuid": "6c139e75eb801324ba20e5efe9fabdaf"
+    },
+    {
+      "oldGuid": "64c14b716f15dac47ad5b53c4a22ffcb",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Textures",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Textures",
+      "newGuid": "ca726192def2fc6439b2448d78c0d318"
+    },
+    {
+      "oldGuid": "bdd506c722bf04d4682ff4a01bce9c93",
+      "oldPath": "Packages/com.codingriver.map-regions/Tests/EditMode",
+      "newPath": "Packages/com.codingriver.mapregions/Tests/EditMode",
+      "newGuid": "cbda897e6861c2d4cb49da8fbc240b3c"
+    },
+    {
+      "oldGuid": "d5b667d873776ce4487d15b614f2d569",
+      "oldPath": "Packages/com.codingriver.map-regions/Tests/EditMode/CodingRiver.MapRegions.Tests.asmdef",
+      "newPath": "Packages/com.codingriver.mapregions/Tests/EditMode/CodingRiver.MapRegions.Tests.asmdef",
+      "newGuid": "ada583ddba206dd419253b6152ba39c2"
+    },
+    {
+      "oldGuid": "ef66ffc16afac0547ac5a3856b8afa8a",
+      "oldPath": "Packages/com.codingriver.map-regions/Tests/EditMode/RegionTests.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Tests/EditMode/MapRegionRenderingTests.cs",
+      "newGuid": "300d606153a58e64ebdc7d22cc4a9667"
+    },
+    {
+      "oldGuid": "1f853fbeae3636442b11ce4629654cc0",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Geometry/RegionContourBuilder.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Geometry/GridContourBuilder.cs",
+      "newGuid": "b6af902181f2eba43aa07741e29c251f"
+    },
+    {
+      "oldGuid": "1622af68518ca3e47b2ca524ac13742b",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Geometry/RegionMeshBuilder.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Geometry/ContourStrokeMeshBuilder.cs",
+      "newGuid": "121b72e21b7c85146bc5f0c886309f14"
+    },
+    {
+      "oldGuid": "2515f79dc5fcd67e0fd00f94d6d53a04",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Materials/RegionBorder.mat",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Materials/RegionOutlineMesh.mat",
+      "newGuid": "da318cc39215f4b4db529d7e178d3b68"
+    },
+    {
+      "oldGuid": "411b1224a811555e7167bd761f94ea18",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Materials/RegionBorderLod.mat",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Materials/RegionOutlineMeshLod.mat",
+      "newGuid": "bb0c24f7074929b419466b24a115ba2a"
+    },
+    {
+      "oldGuid": "405c795913ad091099a216db15814a80",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Materials/RegionMask.mat",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Materials/RegionStateOverlay.mat",
+      "newGuid": "18f137773355be94daf03cde1ab8d2c8"
+    },
+    {
+      "oldGuid": "14f644335a3ec55317287ad3ceade0d7",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Prefabs/RegionMask.prefab",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Prefabs/RegionStateOverlay.prefab",
+      "newGuid": "9c8ec372fcaad6646b5a9c29a29d3ed1"
+    },
+    {
+      "oldGuid": "21600fe60e69ac8bf8a391bcbf6a4813",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Prefabs/SpriteInnerCorner.prefab",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Prefabs/CityOutlineInnerCorner.prefab",
+      "newGuid": "a47bff3892d0dc44faebee319dacce9f"
+    },
+    {
+      "oldGuid": "9b48a8cc03a0e00935d37c401b9cd977",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Prefabs/SpriteLine.prefab",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Prefabs/CityOutlineSegment.prefab",
+      "newGuid": "dabc4ec0d09a2984f8b2951e60a6e0f2"
+    },
+    {
+      "oldGuid": "12b707d68134dec15a5db794020ae397",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Prefabs/SpriteOuterCorner.prefab",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Prefabs/CityOutlineOuterCorner.prefab",
+      "newGuid": "904477ed46542724796dc4c59bacbe38"
+    },
+    {
+      "oldGuid": "82211fd4268a28144ac797cc92bb858a",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Mask",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Mask",
+      "newGuid": "7dc91b5f9fa9c064596f42151866ec43"
+    },
+    {
+      "oldGuid": "81097559f7f5f8d4293f8041e9e98fb4",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Mesh",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Mesh",
+      "newGuid": "0fafbbd01c7967b45b006f8205c02ad6"
+    },
+    {
+      "oldGuid": "bf49476791105154eb700512190bbf32",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Sprite",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Sprite",
+      "newGuid": "68fabae95ec95614eace6ae5033e90e6"
+    },
+    {
+      "oldGuid": "dbd3cccb3729ef5ad8c8fcc0c0a10367",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Shaders/DemoGround.shader",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Shaders/RegionSampleGround.shader",
+      "newGuid": "c08b1e7a355e9794e91ec5ff196a094b"
+    },
+    {
+      "oldGuid": "d993ee3b6833a3705fb5a1276e9fd5de",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Shaders/RegionBorder.shader",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Shaders/RegionOutlineMesh.shader",
+      "newGuid": "6e64626f01ec94f4a989253077c167fd"
+    },
+    {
+      "oldGuid": "7380ea6ccbd1ad74920d8cebbec4bb8b",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Shaders/RegionBorderLod.shader",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Shaders/RegionOutlineMeshLod.shader",
+      "newGuid": "8853312490f56f54ba60fd6b9b5b6dc3"
+    },
+    {
+      "oldGuid": "ad2686d755ba2ac99a1bd6e93aed0fe4",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Shaders/RegionMask.shader",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Shaders/RegionStateOverlay.shader",
+      "newGuid": "177b00045da178648aae80a88b166eb9"
+    },
+    {
+      "oldGuid": "4f4a3b4e8ff4d39456321bf0900e4b00",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Sprites/InnerCorner.png",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Sprites/CityOutlineInnerCorner.png",
+      "newGuid": "1a6f819fd47bebd47b23d2c0b8377a22"
+    },
+    {
+      "oldGuid": "84f0dc4ade820f4d87bcc8670e8a6baf",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Sprites/Line.png",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Sprites/CityOutlineSegment.png",
+      "newGuid": "ec2338335c0ca0f4c9c89a9371b057fd"
+    },
+    {
+      "oldGuid": "406ccf5caf54a81a911025093cea96cd",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Sprites/OuterCorner.png",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Sprites/CityOutlineOuterCorner.png",
+      "newGuid": "cd872c8f924482b429d54492775f0cce"
+    },
+    {
+      "oldGuid": "4d2000e9a85553028c08d1c64d5ceb4a",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Textures/Border.png",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Textures/TerritoryOutlineProfile.png",
+      "newGuid": "2eaba7b5f187bd74e9f37d4c8e53c1ca"
+    },
+    {
+      "oldGuid": "4dc4660a7950f6c42bf600c5340d2003",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Mask/RegionMask.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Mask/RegionStateMask.cs",
+      "newGuid": "59af2b2f4dbcb48468066be796c7c007"
+    },
+    {
+      "oldGuid": "3dde95bde392d484c9fd54794ca4b392",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Mask/RegionMaskRenderer.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Mask/RegionStateOverlayRenderer.cs",
+      "newGuid": "777291b5f9410f645a51c1a66034f2b8"
+    },
+    {
+      "oldGuid": "c32ea721c435add468f39b98d6460269",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Mesh/RegionMeshRenderer.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Mesh/MeshRegionOutlineRenderer.cs",
+      "newGuid": "8251b340c13e5bb429a4c8a192fdca45"
+    },
+    {
+      "oldGuid": "f674bf57a98b28d428934bfdeacfefe1",
+      "oldPath": "Packages/com.codingriver.map-regions/Runtime/Renderers/Sprite/RegionSpriteRenderer.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Runtime/Renderers/Sprite/SpriteRegionOutlineRenderer.cs",
+      "newGuid": "2ed187ce25b164b4a88a57a8f3f36ac8"
+    },
+    {
+      "oldGuid": "59c73f0df429c394ba56f6b8eb342dbd",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/BattleRoyaleRegions/03_BattleRoyaleRegions.unity",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/03_BattleRoyaleRegionOverlay/03_BattleRoyaleRegionOverlay.unity",
+      "newGuid": "c634208d86a4b88438fcec2da5b15ec4"
+    },
+    {
+      "oldGuid": "bcdc445cae340ba1d786a722dcc274cc",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/BattleRoyaleRegions/BattleRoyaleRegions.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/03_BattleRoyaleRegionOverlay/BattleRoyaleRegionOverlayDemo.cs",
+      "newGuid": "35359e341cef2534abaf122680c0c417"
+    },
+    {
+      "oldGuid": "6d7d3cc903a456d281b748e82e42579b",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/BattleRoyaleRegions/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/03_BattleRoyaleRegionOverlay/SampleChineseFont.ttf",
+      "newGuid": "697487d224a013145b79143bf6111ebe"
+    },
+    {
+      "oldGuid": "ed05fb25ea255f6ab75feee44728845e",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/BattleRoyaleRegions/OFL.txt",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/03_BattleRoyaleRegionOverlay/OFL.txt",
+      "newGuid": "e217dd935a527834ca468a54c8cdc795"
+    },
+    {
+      "oldGuid": "392eaba1daaaa377786adf9382ed8294",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/BattleRoyaleRegions/README.md",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/03_BattleRoyaleRegionOverlay/README.md",
+      "newGuid": "fcf66494ddc926d4f8ce73f77f3a5fb2"
+    },
+    {
+      "oldGuid": "b98ec2b59052e8d5859c0780ab58508a",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/AllianceTerritory/04_AllianceTerritory.unity",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/04_AllianceTerritoryOutline/04_AllianceTerritoryOutline.unity",
+      "newGuid": "d05101d40da94354f8d149e6360b521e"
+    },
+    {
+      "oldGuid": "2a50131259ac80f6129280113dc324cf",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/AllianceTerritory/AllianceTerritory.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/04_AllianceTerritoryOutline/AllianceTerritoryOutlineDemo.cs",
+      "newGuid": "1f6596fbbaccf2344b8474b6f6520f8c"
+    },
+    {
+      "oldGuid": "a2e83662e310544ba7cbfb6798c25db3",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/AllianceTerritory/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/04_AllianceTerritoryOutline/SampleChineseFont.ttf",
+      "newGuid": "77ad665f68e49fc4e9d6bff447ab35a4"
+    },
+    {
+      "oldGuid": "b5ecc346e960550da5f5a82784f2765c",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/AllianceTerritory/OFL.txt",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/04_AllianceTerritoryOutline/OFL.txt",
+      "newGuid": "ac12857041ac7654db260c4de454a500"
+    },
+    {
+      "oldGuid": "0fe5785d7003cc19f0fcc0668b6543ec",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/AllianceTerritory/README.md",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/04_AllianceTerritoryOutline/README.md",
+      "newGuid": "30d2602603ad4bf439dbd92fb4104382"
+    },
+    {
+      "oldGuid": "ea71ce4b89bd2db76d6b83693c76a9c5",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/CityAreaBorder/06_CityAreaBorder.unity",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/06_CityDistrictOutline/06_CityDistrictOutline.unity",
+      "newGuid": "d6bc373687338ab4cb1d3b8b4fbbb3da"
+    },
+    {
+      "oldGuid": "67929a0d5a75bfc293a9352231dfbcff",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/CityAreaBorder/CityAreaBorder.cs",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/06_CityDistrictOutline/CityDistrictOutlineDemo.cs",
+      "newGuid": "580fe7622cd7e9545a6ec9d09306bc9d"
+    },
+    {
+      "oldGuid": "862603625ebd5e36b2f7dbcc911aed43",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/CityAreaBorder/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/06_CityDistrictOutline/SampleChineseFont.ttf",
+      "newGuid": "1f136b6fb1f081544a6499e3a1c9fdeb"
+    },
+    {
+      "oldGuid": "64b1f8f02fd05405ae5a084fad8697d0",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/CityAreaBorder/OFL.txt",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/06_CityDistrictOutline/OFL.txt",
+      "newGuid": "4c0c1060dc0dc0b4fadc1af5173abafd"
+    },
+    {
+      "oldGuid": "8683dad53bfe1f569e05152da4ae86b8",
+      "oldPath": "Packages/com.codingriver.map-regions/Samples~/CityAreaBorder/README.md",
+      "newPath": "Packages/com.codingriver.mapregions/Samples~/06_CityDistrictOutline/README.md",
+      "newGuid": "e02b75d6261fa724a984bab0300f4eb6"
+    }
+  ],
+  "renamedTypes": {
+    "RegionContour": "GridContour",
+    "RegionContourBuilder": "GridContourBuilder",
+    "RegionMeshBuilder": "ContourStrokeMeshBuilder",
+    "RegionMask": "RegionStateMask",
+    "RegionMaskRenderer": "RegionStateOverlayRenderer",
+    "RegionMeshRenderer": "MeshRegionOutlineRenderer",
+    "RegionSpriteRenderer": "SpriteRegionOutlineRenderer",
+    "RegionTests": "MapRegionRenderingTests",
+    "BattleRoyaleRegions": "BattleRoyaleRegionOverlayDemo",
+    "AllianceTerritory": "AllianceTerritoryOutlineDemo",
+    "CityAreaBorder": "CityDistrictOutlineDemo"
+  },
+  "renamedScenes": {
+    "03_BattleRoyaleRegions": "03_BattleRoyaleRegionOverlay",
+    "04_AllianceTerritory": "04_AllianceTerritoryOutline",
+    "06_CityAreaBorder": "06_CityDistrictOutline"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CodingRiver.MapRegions.Tests",
+  "references": [
+    "CodingRiver.MapRegions"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

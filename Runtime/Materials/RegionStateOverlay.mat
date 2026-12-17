@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RegionStateOverlay
+  m_Shader: {fileID: 4800000, guid: 177b00045da178648aae80a88b166eb9, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3010
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _LineTex:
+        m_Texture: {fileID: 2800000, guid: 2eaba7b5f187bd74e9f37d4c8e53c1ca, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaBias: 1.66
+    - _Ammount: 1.5
+    - _Frequency: 3
+    - _LineBias: 2.39
+    - _LineOffset: 0
+    - _LinePower: 0
+    - _OutlineWidth: 1
+    - _PixelSize: 1
+    - _PreUnsafeAmount: 1
+    - _PreUnsafeBias: 0.3
+    m_Colors:
+    - _BoundLineColor: {r: 0.027950764, g: 0, b: 1, a: 0.7647059}
+    - _Color: {r: 1, g: 0.0141509175, b: 0.0141509175, a: 0.3254902}
+    - _OutlineColor: {r: 0.6226415, g: 0.60595256, b: 0.014684939, a: 0.5686275}
+    - _PosData: {r: 360, g: 36360, b: 900, a: 900}
+    - _PreUnsafeColor: {r: 0.49019608, g: 0, b: 0, a: 0.23529412}
+    - _SafeLineColor: {r: 0.0878871, g: 0.745283, b: 0.0878871, a: 0.7019608}
+    - _UnsafeColor: {r: 0.3679245, g: 0, b: 0, a: 0.47058824}
+    - _UnsafeLineColor: {r: 1, g: 0.11111108, b: 0, a: 1}
+    - _preunsafeLineColor: {r: 1, g: 0.15474868, b: 0.033018887, a: 1}
+  m_BuildTextureStacks: []

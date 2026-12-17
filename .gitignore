@@ -1,0 +1,36 @@
+# Unity and UPilot local output
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/MemoryCaptures/
+**/Recordings/
+**/.upilot/
+**/.validation/
+
+# IDE and machine-generated files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.opendb
+*.VC.db
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Distribution archives
+*.tgz
+*.tar.gz
+*.unitypackage
+*.zip
+*.7z
